@@ -1,0 +1,6 @@
+{
+  "name": "VoiceMaster",
+  "description": "AI voice studio for text-to-speech, voice cloning, Bengali/Hindi/English/Urdu generation, ElevenLabs & Gemini voices, automatic SRT subtitles, and daily 5-hour quota tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
